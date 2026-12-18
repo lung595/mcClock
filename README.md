@@ -17,6 +17,8 @@ No redrawn clock, no approximations: the texture and the frame come from Mojang'
 | --- | --- |
 | ![The Minecraft clock on the desktop widget at noon, the sun on top, over a rounded translucent tile](docs/images/desktop.png) | ![The Minecraft clock as a dashboard card at 12:55, on the dark dashboard surface](docs/images/dashboard.png) |
 
+![The Dux dashboard overview: the Minecraft clock card top left, next to Weather, the Calendar, media controls and Screen time](docs/images/dashboard-overview.png)
+
 ## Getting started
 
 ### Requirements
