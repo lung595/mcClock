@@ -1,0 +1,33 @@
+{
+    "$schema": "https://github.com/duxlabs-dev/dux-shell/raw/refs/heads/master/quickshell/PLUGINS/plugin-schema.json",
+    "id": "mcClock",
+    "name": "Minecraft Clock",
+    "description": "The Minecraft clock item, pixel for pixel, turning with your local time. On the desktop and in the dashboard.",
+    "version": "1.0.0",
+    "author": "lung595",
+    "license": "MIT",
+    "icon": "schedule",
+    "type": "composite",
+    "capabilities": ["daemon", "desktop-widget", "dash-card"],
+    "components": {
+        "daemon": "./McClockDaemon.qml",
+        "desktop": "./McClockDesktop.qml",
+        "dashCard": "./McClockCard.qml"
+    },
+    "dash": {
+        "card": {
+            "title": "Minecraft Clock",
+            "icon": "schedule",
+            "w": 1,
+            "h": 1,
+            "minW": 1,
+            "minH": 1,
+            "maxW": 3,
+            "maxH": 3
+        }
+    },
+    "settings": "./McClockSettings.qml",
+    "requires_dms": ">=2.0.0",
+    "dependencies": ["unzip"],
+    "permissions": ["settings_read", "settings_write", "process", "network"]
+}

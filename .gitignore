@@ -1,0 +1,4 @@
+# Mojang's clock files are downloaded into the DMS cache, never committed here
+clock_*.png
+clock_*.json
+client.jar

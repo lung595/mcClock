@@ -1,0 +1,38 @@
+{
+  "Download failed": {
+    "Download failed": "Échec du téléchargement"
+  },
+  "Downloading the clock from Mojang…": {
+    "Downloading the clock from Mojang…": "Téléchargement de l'horloge depuis Mojang…"
+  },
+  "Retry": {
+    "Retry": "Réessayer"
+  },
+  "Desktop size": {
+    "Desktop size": "Taille sur le bureau"
+  },
+  "Screen pixels per texture pixel. The dashboard card fits its cell.": {
+    "Screen pixels per texture pixel. The dashboard card fits its cell.": "Pixels d'écran par pixel de texture. La carte du tableau de bord s'adapte à sa case."
+  },
+  "Show the time": {
+    "Show the time": "Afficher l'heure"
+  },
+  "The time as text under the clock": {
+    "The time as text under the clock": "L'heure en texte sous l'horloge"
+  },
+  "Time format": {
+    "Time format": "Format de l'heure"
+  },
+  "Like the shell": {
+    "Like the shell": "Comme le shell"
+  },
+  "24 hours": {
+    "24 hours": "24 heures"
+  },
+  "12 hours": {
+    "12 hours": "12 heures"
+  },
+  "Minecraft Clock": {
+    "Minecraft Clock": "Horloge Minecraft"
+  }
+}
