@@ -7,8 +7,10 @@ DesktopPluginComponent {
 
     readonly property int clockScale: pluginData.size ?? 8
 
-    minWidth: 64
-    minHeight: 64
+    readonly property int minClockSize: Theme.iconSizeLarge + Theme.spacingL * 2
+
+    minWidth: minClockSize
+    minHeight: minClockSize
     property real defaultWidth: 16 * clockScale / Screen.devicePixelRatio + Theme.spacingL * 2
     property real defaultHeight: defaultWidth + ((pluginData.showTime ?? false) ? Theme.fontSizeLarge * 2 : 0)
 
